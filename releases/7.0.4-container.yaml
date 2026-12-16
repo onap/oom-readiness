@@ -1,0 +1,8 @@
+distribution_type: 'container'
+container_release_tag: '7.0.4'
+project: 'oom/readiness'
+log_dir: 'oom-readiness-docker-merge-master/426'
+ref: ddae7dbd7fc97f25c2a36f5a495f92f1420e1adf
+containers:
+  - name: 'oom/readiness'
+    version: 'latest'
