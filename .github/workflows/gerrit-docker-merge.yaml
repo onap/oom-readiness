@@ -197,7 +197,7 @@ jobs:
     permissions:
       contents: read
     # yamllint disable-line rule:line-length
-    uses: lfreleng-actions/docker-workflows/.github/workflows/merge.yaml@55ab8c97e089c14dbec239953e5bb81464f668bb  # v0.13.1
+    uses: lfreleng-actions/docker-workflows/.github/workflows/merge.yaml@e3962bbf8239fc4800dd2d2bdc610b036708adca  # v0.14.0
     with:
       # With GERRIT_DISABLED the gerrit_* values are blanked, so the
       # reusable checks out the default branch.
