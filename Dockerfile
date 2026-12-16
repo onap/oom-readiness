@@ -1,4 +1,4 @@
-FROM nexus3.onap.org:10001/golang:1.26.10 AS builder
+FROM nexus3.onap.org:10001/golang:1.26.12 AS builder
 
 WORKDIR /app
 
